@@ -1,0 +1,143 @@
+/* Interview integration fixes layered over the shared LawHelpMN theme. */
+#daquestion .al_doc_table .al_buttons {
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+#daquestion .al_doc_table .al_buttons .al_button {
+  flex: 1 1 9rem;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding-inline: 0.75rem;
+  white-space: normal;
+  overflow-wrap: normal;
+}
+
+@media (max-width: 575.98px) {
+  #daquestion .al_doc_table .al_buttons {
+    flex-direction: column;
+  }
+
+  #daquestion .al_doc_table .al_buttons .al_button {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}
+
+/* Stack the title and actions before two half-width columns become too tight. */
+@media (max-width: 767.98px) {
+  #daquestion .al_doc_table_row > .al_doc_title,
+  #daquestion .al_doc_table_row > .al_buttons {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    text-align: left;
+  }
+}
+
+/* Keep the information-button color and give its text sufficient contrast. */
+#daquestion .btn-info,
+#daquestion .btn-info:visited,
+#daquestion .btn-info:hover,
+#daquestion .btn-info:focus,
+#daquestion .btn-info:active {
+  color: #14313b;
+}
+
+/* Darker brand green also keeps white footer links readable on hover/focus. */
+footer.dafooter {
+  --lhmn-footer-bg: #365700;
+  background-color: #365700 !important;
+  color: #fff;
+}
+
+footer.dafooter a,
+footer.dafooter a:visited,
+footer.dafooter a:hover,
+footer.dafooter a:focus,
+footer.dafooter a:active {
+  color: #fff;
+}
+
+#daquestion .da-review-action {
+  max-width: 100%;
+  white-space: normal;
+}
+
+@media (max-width: 575.98px) {
+  #daquestion .da-review-action {
+    display: block;
+    float: none;
+    width: 100%;
+    min-height: 44px;
+    margin-inline: 0 !important;
+    padding-block: 0.6rem;
+    text-align: left;
+  }
+
+  footer.dafooter {
+    position: static;
+    height: auto;
+    min-height: 60px;
+    line-height: 1.5;
+    overflow: visible;
+    padding: 0.5rem 0.75rem;
+  }
+
+  footer.dafooter a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin: 0.25rem 0.5rem;
+    vertical-align: middle;
+  }
+
+  body.da-pad-for-footer {
+    margin-bottom: 0;
+  }
+}
+
+.hcd-icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -0.15em;
+  margin-inline-end: 0.25em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#daquestion a:focus-visible,
+#daquestion button:focus-visible,
+#daquestion input:focus-visible,
+#daquestion textarea:focus-visible,
+#daquestion select:focus-visible,
+#daquestion [role="checkbox"]:focus-visible,
+#daquestion [role="radio"]:focus-visible {
+  outline: 3px solid #0c5781;
+  outline-offset: 3px;
+}
+
+footer.dafooter a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+/* Keep the mobile section chooser inside the viewport even with long labels. */
+@media (max-width: 575.98px) {
+  body.dabody.da-pad-for-navbar {
+    padding-top: var(--hcd-fixed-header-space, 70px);
+  }
+
+  #daDropdownSections {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 0.75rem;
+    white-space: normal;
+  }
+}

@@ -9,6 +9,7 @@ Feature: Complete a representative interview
     When I get to "download health care directive" with this data:
       | var | value | trigger |
       | acknowledged_information_use | True | |
+      | signing_method | notary | |
       | users[0].name.first | Maya | |
       | users[0].name.last | Rivera | |
       | users[0].birthdate | 01/02/1970 | |
@@ -23,3 +24,6 @@ Feature: Complete a representative interview
     And I download "health_care_directive_2026.pdf"
     And the downloaded PDF "health_care_directive_2026.pdf" should not contain "Alex Primary"
     And the downloaded PDF "health_care_directive_2026.pdf" should contain "Keep me comfortable"
+    And the downloaded PDF "health_care_directive_2026.pdf" should contain "Notary Public"
+    And the downloaded PDF "health_care_directive_2026.pdf" should not contain "(Signature of Witness One)"
+    And I should see the phrase "Print multiple copies"

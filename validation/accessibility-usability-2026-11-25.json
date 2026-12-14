@@ -1,0 +1,2238 @@
+{
+  "date": "2026-11-25",
+  "scope": "Local automated accessibility, keyboard interaction, layout, and PDF structure checks; not full WCAG/PDF-UA certification or an intended-user study",
+  "browser": "Chromium 156.0.8078.108 headless Linux",
+  "axe_core": "4.7.2",
+  "axe_tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa"
+  ],
+  "tested_source_files_match_prior_passing_suite": 28,
+  "installed_application_hashes_match_working_tree": true,
+  "application_or_legal_wording_changed": false,
+  "scan_state_count": 23,
+  "viewport_scan_count": 69,
+  "screens": [
+    {
+      "id": "address",
+      "heading": "What is Alex Primary\u2019s address?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 28
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        }
+      ]
+    },
+    {
+      "id": "agent-0",
+      "heading": "What is Alex Primary\u2019s address?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 28
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        }
+      ]
+    },
+    {
+      "id": "agent-1",
+      "heading": "Tell us about Alex Primary",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "agent-do-you-want-to-choose-an-alternate-agent-",
+      "heading": "Do you want to choose an alternate agent?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 24
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 24
+        }
+      ]
+    },
+    {
+      "id": "agent-do-you-want-to-limit-what-your-agent-can-decide-",
+      "heading": "Do you want to limit what your agent can decide?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "agent-tell-us-about-taylor-alternate",
+      "heading": "Tell us about Taylor Alternate",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "agent-what-is-taylor-alternate-s-address-",
+      "heading": "What is Taylor Alternate\u2019s address?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 28
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        }
+      ]
+    },
+    {
+      "id": "agent-who-do-you-want-as-your-alternate-agent-",
+      "heading": "Who do you want as your alternate agent?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 28
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        }
+      ]
+    },
+    {
+      "id": "alternate-choice",
+      "heading": "Do you want to choose an alternate agent?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 24
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 24
+        }
+      ]
+    },
+    {
+      "id": "birthdate",
+      "heading": "When was Maya Rivera born?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-valid-attr-value",
+            "color-contrast"
+          ],
+          "passed_rule_count": 28
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-valid-attr-value",
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-valid-attr-value",
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        }
+      ]
+    },
+    {
+      "id": "blank-wishes-error",
+      "heading": "What are your wishes after death?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "choices",
+      "heading": "What do you want your directive to include?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  ".da-container"
+                ]
+              ]
+            },
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  ".da-container"
+                ]
+              ]
+            },
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 24
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  ".da-container"
+                ]
+              ]
+            },
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 24
+        }
+      ]
+    },
+    {
+      "id": "download",
+      "heading": "Review and print your directive",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".btn-sm"
+                ],
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 640,
+          "document_width": 746,
+          "reader_content_overflow": [
+            {
+              "tag": "A",
+              "cls": "btn btn-primary btn-darevisit al_download al_button",
+              "text": " Download\nInstructions"
+            },
+            {
+              "tag": "A",
+              "cls": "btn btn-primary btn-darevisit al_download al_button",
+              "text": " Download\nHealth care directive"
+            }
+          ],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".btn-sm"
+                ],
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 23
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [
+            {
+              "tag": "A",
+              "cls": "btn btn-primary btn-darevisit al_download al_button",
+              "text": " Download\nInstructions"
+            },
+            {
+              "tag": "A",
+              "cls": "btn btn-primary btn-darevisit al_download al_button",
+              "text": " Download\nHealth care directive"
+            }
+          ],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".btn-sm"
+                ],
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 23
+        }
+      ]
+    },
+    {
+      "id": "intro",
+      "heading": "Make a Minnesota health care directive: LawHelpMN",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ],
+                [
+                  "a[data-linknum=\"7\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-allowed-attr",
+            "aria-valid-attr-value",
+            "color-contrast",
+            "link-in-text-block"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-allowed-attr",
+            "aria-valid-attr-value",
+            "color-contrast",
+            "link-in-text-block"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-allowed-attr",
+            "aria-valid-attr-value",
+            "color-contrast",
+            "link-in-text-block"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "heading": "What is your name?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 28
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 26
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "heading": "Review your answers",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [],
+          "passed_rule_count": 23
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 23
+        }
+      ]
+    },
+    {
+      "id": "route-2",
+      "heading": "What matters to you about your health care?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "route-3",
+      "heading": "How might your health affect your life and family?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "route-4",
+      "heading": "What care would you want in these situations?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "route-5",
+      "heading": "What are your wishes about long-term care and pain relief?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "route-6",
+      "heading": "What else do you want people to know?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "route-7",
+      "heading": "What are your wishes after death?",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ],
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 27
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ],
+                [
+                  "a[data-linknum=\"5\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"4\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "color-contrast"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    },
+    {
+      "id": "terms-error",
+      "heading": "Make a Minnesota health care directive: LawHelpMN",
+      "viewports": [
+        {
+          "css_width": 1280,
+          "document_width": 1280,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"6\"]"
+                ],
+                [
+                  "a[data-linknum=\"7\"]"
+                ],
+                [
+                  "a[data-linknum=\"8\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-allowed-attr",
+            "aria-valid-attr-value",
+            "color-contrast",
+            "link-in-text-block"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 640,
+          "document_width": 640,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"6\"]"
+                ],
+                [
+                  "a[data-linknum=\"7\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-allowed-attr",
+            "aria-valid-attr-value",
+            "color-contrast",
+            "link-in-text-block"
+          ],
+          "passed_rule_count": 25
+        },
+        {
+          "css_width": 320,
+          "document_width": 448,
+          "reader_content_overflow": [],
+          "rule_violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[data-linknum=\"6\"]"
+                ]
+              ]
+            }
+          ],
+          "incomplete_rules": [
+            "aria-allowed-attr",
+            "aria-valid-attr-value",
+            "color-contrast",
+            "link-in-text-block"
+          ],
+          "passed_rule_count": 25
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "A01",
+      "priority": "high",
+      "status": "confirmed",
+      "topic": "Download buttons overflow narrow layouts",
+      "evidence": "Individual View/Download rows extend beyond the viewport at 320 and 640 CSS pixels; confirmed visually. This also occurs without the development debug block.",
+      "owner": "Developer; shared theme/AssemblyLine integration",
+      "next_action": "Make the download rows and buttons wrap or stack, then retest reflow and keyboard download access."
+    },
+    {
+      "id": "A02",
+      "priority": "high",
+      "status": "confirmed",
+      "topic": "Edit answers and footer links have insufficient text contrast",
+      "evidence": "axe-core reports 1.95:1 for white text on #0dcaf0 on Edit answers, and 3.69:1 for #e3e8e8 text on #518302 on Share/feedback footer links. The rule expects 4.5:1 for this text.",
+      "owner": "Developer and shared branding maintainer",
+      "next_action": "Adjust Edit answers and footer text/background colors without changing the wording; verify all relevant states."
+    },
+    {
+      "id": "A03",
+      "priority": "medium",
+      "status": "confirmed by automated rule",
+      "topic": "Route-choice group has unsupported ARIA state",
+      "evidence": "aria-required=true is rendered on a generic div in the required checkbox group; axe aria-allowed-attr reports it. The checkbox choices themselves have accessible names and keyboard operation.",
+      "owner": "Developer/Docassemble integration",
+      "next_action": "Use supported grouping/required-state semantics and rerun the affected rule and screen-reader check."
+    },
+    {
+      "id": "A04",
+      "priority": "medium",
+      "status": "observed; assistive-technology follow-up needed",
+      "topic": "Definition popup dismissal is unclear",
+      "evidence": "The green-words definition opens with Enter and is connected by aria-describedby. Escape and a second Enter left a popup in the DOM during the local check. DOM presence alone does not prove visible persistence; confirm dismissal and audio behavior with a screen reader. Tab navigation continued without a trap.",
+      "owner": "Developer/Docassemble integration",
+      "next_action": "Provide or confirm a keyboard dismissal action that does not require moving focus away."
+    },
+    {
+      "id": "A05",
+      "priority": "medium",
+      "status": "usability observation",
+      "topic": "Review actions have repeated generic names",
+      "evidence": "The Chromium accessibility tree exposes repeated Edit button names; the affected answer is provided by adjacent text. Do not treat the automated rule pass as proof that navigating a button list is clear.",
+      "owner": "Developer/AssemblyLine integration",
+      "next_action": "Give each edit action an accessible name that includes the answer or section, then test review navigation."
+    },
+    {
+      "id": "A06",
+      "priority": "low",
+      "status": "confirmed visually",
+      "topic": "Literal icon tokens appear in navigation",
+      "evidence": "Sign-in and sharing text includes literal :sign-in-alt: and :share-alt-square: tokens. Icons in other controls render normally.",
+      "owner": "Developer/shared theme integration",
+      "next_action": "Repair icon rendering or remove decorative tokens while retaining the link wording."
+    },
+    {
+      "id": "A07",
+      "priority": "medium",
+      "status": "partial check; not an audio announcement result",
+      "topic": "Blank-instruction correction focus needs review",
+      "evidence": "An empty instructions-only route is blocked with the correct message. The last textarea is invalid and has describedby/errormessage associations in the accessibility tree, but initial focus lands on the first wishes textarea. No live alert was observed.",
+      "owner": "Developer and screen-reader tester",
+      "next_action": "Verify the error is announced at the time of failure; improve focus or the error summary if needed."
+    },
+    {
+      "id": "A08",
+      "priority": "deployment setting",
+      "status": "development-only observation",
+      "topic": "Debug text causes additional horizontal scrolling",
+      "evidence": "Long code/session lines overflow at 320 CSS pixels. These are development debug output, separate from the real download-row issue.",
+      "owner": "Project owner/deployer",
+      "next_action": "Disable public debug output and repeat responsive checks in the release configuration."
+    }
+  ],
+  "keyboard": {
+    "method": "Real Tab/Space/type/Enter events through Puppeteer. Input controls and actions were traversed; this is not a human observation. Initial instructions-only navigation focused Next programmatically before Enter; the later combined route used Tab to Next.",
+    "actions_recorded": 49,
+    "focus_checks": [
+      {
+        "name": "checkbox",
+        "reached_by_tab": true,
+        "before": {
+          "background": "rgb(13, 125, 156)",
+          "color": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(13, 125, 156)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "shadow": "none",
+          "focusVisible": false,
+          "classes": "text-start btn dalabelauty dafield0 danon-nota-checkbox checkbox-icon btn-primary"
+        },
+        "focused": {
+          "background": "rgb(81, 131, 2)",
+          "color": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(10, 100, 125)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "shadow": "rgba(49, 145, 171, 0.5) 0px 0px 0px 4px",
+          "focusVisible": true,
+          "classes": "text-start btn dalabelauty dafield0 danon-nota-checkbox checkbox-icon btn-primary"
+        }
+      },
+      {
+        "name": "next",
+        "reached_by_tab": true,
+        "before": {
+          "background": "rgb(13, 125, 156)",
+          "color": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(13, 125, 156)",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "shadow": "none",
+          "focusVisible": false,
+          "classes": "btn btn-da btn-primary"
+        },
+        "focused": {
+          "background": "rgb(81, 131, 2)",
+          "color": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(10, 100, 125)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "shadow": "rgba(49, 145, 171, 0.5) 0px 0px 0px 4px",
+          "focusVisible": true,
+          "classes": "btn btn-da btn-primary"
+        }
+      }
+    ],
+    "help_menu": {
+      "help_tabs": 5,
+      "help_open": {
+        "expanded": null,
+        "description": "popover999670",
+        "popover": [
+          {
+            "text": "Green words are legal terms or a short way of referring to something that needs more explanation. The definition or explanation pops up when you tap the green words.",
+            "role": "tooltip"
+          }
+        ],
+        "focus": "green words (term definition)"
+      },
+      "after_escape": {
+        "popover_count": 1,
+        "focus": "green words (term definition)"
+      },
+      "after_enter_toggle": {
+        "popover_count": 1,
+        "focus": "green words (term definition)"
+      },
+      "menu_tabs": 12,
+      "menu_open": {
+        "expanded": "true",
+        "text": "Sign in or sign up to save answers",
+        "overflow": true
+      },
+      "menu_closed": "false"
+    }
+  },
+  "combined_route_reached_download": true,
+  "validation": {
+    "message": "Write at least one health care instruction, or go back and choose an agent.",
+    "initial_focus_tag": "TEXTAREA",
+    "association": "Last textarea invalid=true with describedby/errormessage in AX tree",
+    "error_recovery_to_download": "Verified after entering a wish; prior nine-scenario suite separately covers downloaded-PDF contents"
+  },
+  "pdf_structure": {
+    "date": "2026-11-25",
+    "scope": "Offline PDF structure and font inspection; not PDF/UA certification or a screen-reader test",
+    "documents": [
+      {
+        "file": "00-Amanda-review-guide-and-checklist.pdf",
+        "pages": 5,
+        "language": "en",
+        "title": "Health care directive review package for Amanda",
+        "marked": true,
+        "structure_roles": {
+          "/Document": 1,
+          "/Title": 1,
+          "/P": 76,
+          "/H1": 6,
+          "/H2": 14
+        },
+        "fonts": {
+          "/BCDEEE+ArialMT": {
+            "embedded": true,
+            "to_unicode": false
+          },
+          "/BCDFEE+Calibri": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/BCDGEE+Calibri": {
+            "embedded": true,
+            "to_unicode": false
+          },
+          "/BCDHEE+Arial-BoldMT": {
+            "embedded": true,
+            "to_unicode": false
+          },
+          "/BCDIEE+Calibri-Bold": {
+            "embedded": true,
+            "to_unicode": false
+          },
+          "/BCDJEE+ArialMT": {
+            "embedded": true,
+            "to_unicode": true
+          }
+        },
+        "links": 0,
+        "document_title_display": true,
+        "bookmarks": 0
+      },
+      {
+        "file": "06-FICTIONAL-next-steps.pdf",
+        "pages": 1,
+        "language": "en-US",
+        "title": "Next steps for your Minnesota health care directive",
+        "marked": true,
+        "structure_roles": {
+          "/Document": 1,
+          "/Title": 1,
+          "/Standard": 7,
+          "/H1": 4,
+          "/Link": 1
+        },
+        "fonts": {
+          "/BAAAAA+ArialMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/CAAAAA+Arial-BoldMT": {
+            "embedded": true,
+            "to_unicode": true
+          }
+        },
+        "links": 1,
+        "document_title_display": true,
+        "bookmarks": 0
+      },
+      {
+        "file": "samples/01-FICTIONAL-instructions-only.pdf",
+        "pages": 3,
+        "language": "en-US",
+        "title": "Minnesota health care directive",
+        "marked": true,
+        "structure_roles": {
+          "/Document": 1,
+          "/Standard": 44,
+          "/Title": 1,
+          "/H1": 4,
+          "/H2": 3,
+          "/L": 3,
+          "/LI": 9,
+          "/Lbl": 9,
+          "/LBody": 9
+        },
+        "fonts": {
+          "/BAAAAA+ArialMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/CAAAAA+Arial-BoldMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/DAAAAA+TimesNewRomanPSMT": {
+            "embedded": true,
+            "to_unicode": true
+          }
+        },
+        "links": 0,
+        "document_title_display": true,
+        "bookmarks": 0
+      },
+      {
+        "file": "samples/02-FICTIONAL-agent-only.pdf",
+        "pages": 4,
+        "language": "en-US",
+        "title": "Minnesota health care directive",
+        "marked": true,
+        "structure_roles": {
+          "/Document": 1,
+          "/Standard": 51,
+          "/Title": 1,
+          "/H1": 4,
+          "/H2": 4,
+          "/L": 3,
+          "/LI": 12,
+          "/Lbl": 12,
+          "/LBody": 12
+        },
+        "fonts": {
+          "/BAAAAA+ArialMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/CAAAAA+Arial-BoldMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/DAAAAA+TimesNewRomanPSMT": {
+            "embedded": true,
+            "to_unicode": true
+          }
+        },
+        "links": 0,
+        "document_title_display": true,
+        "bookmarks": 0
+      },
+      {
+        "file": "samples/03-FICTIONAL-combined-with-alternate.pdf",
+        "pages": 5,
+        "language": "en-US",
+        "title": "Minnesota health care directive",
+        "marked": true,
+        "structure_roles": {
+          "/Document": 1,
+          "/Standard": 97,
+          "/Title": 1,
+          "/H1": 5,
+          "/H2": 6,
+          "/L": 20,
+          "/LI": 29,
+          "/Lbl": 29,
+          "/LBody": 29
+        },
+        "fonts": {
+          "/BAAAAA+ArialMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/CAAAAA+Arial-BoldMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/DAAAAA+TimesNewRomanPSMT": {
+            "embedded": true,
+            "to_unicode": true
+          }
+        },
+        "links": 0,
+        "document_title_display": true,
+        "bookmarks": 0
+      },
+      {
+        "file": "samples/04-FICTIONAL-combined-without-alternate.pdf",
+        "pages": 4,
+        "language": "en-US",
+        "title": "Minnesota health care directive",
+        "marked": true,
+        "structure_roles": {
+          "/Document": 1,
+          "/Standard": 60,
+          "/Title": 1,
+          "/H1": 5,
+          "/H2": 6,
+          "/L": 4,
+          "/LI": 13,
+          "/Lbl": 13,
+          "/LBody": 13
+        },
+        "fonts": {
+          "/BAAAAA+ArialMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/CAAAAA+Arial-BoldMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/DAAAAA+TimesNewRomanPSMT": {
+            "embedded": true,
+            "to_unicode": true
+          }
+        },
+        "links": 0,
+        "document_title_display": true,
+        "bookmarks": 0
+      },
+      {
+        "file": "samples/05-FICTIONAL-long-answers-and-accented-text.pdf",
+        "pages": 5,
+        "language": "en-US",
+        "title": "Minnesota health care directive",
+        "marked": true,
+        "structure_roles": {
+          "/Document": 1,
+          "/Standard": 76,
+          "/Title": 1,
+          "/H1": 4,
+          "/L": 19,
+          "/LI": 25,
+          "/Lbl": 25,
+          "/LBody": 25,
+          "/H2": 3
+        },
+        "fonts": {
+          "/BAAAAA+ArialMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/CAAAAA+Arial-BoldMT": {
+            "embedded": true,
+            "to_unicode": true
+          },
+          "/DAAAAA+TimesNewRomanPSMT": {
+            "embedded": true,
+            "to_unicode": true
+          }
+        },
+        "links": 0,
+        "document_title_display": true,
+        "bookmarks": 0
+      }
+    ]
+  },
+  "not_performed": [
+    "Audio screen-reader/browser combinations",
+    "Intended-user comprehension sessions",
+    "Physical print/writing-space trial",
+    "Actual desktop browser zoom; 640 CSS-pixel layout used as a 200%-at-1280 reflow proxy",
+    "Full PDF logical reading-order/table/list/artifact validation",
+    "Complete device/browser coverage",
+    "Live external link checks"
+  ],
+  "test_harness_notes": [
+    "A helper initially targeted the hidden native checkbox rather than its visible keyboard label; corrected without an application change.",
+    "A keyboard helper used Enter on a closed select and submitted the form early; corrected to use Tab.",
+    "An initial additional-tab helper shared interview cookies and invalidated an in-progress session. The isolated-context retry timed out; retained the earlier standalone help observations and restarted the combined route. This infrastructure error is not an application finding."
+  ],
+  "all_nine_client_decisions": "pending",
+  "new_full_nine_scenario_run": false,
+  "prior_full_suite": {
+    "scenarios": 9,
+    "steps": 70,
+    "status": "passed; source hashes unchanged"
+  },
+  "ready_for_content_review": true,
+  "ready_for_publication": false,
+  "environment_restored": {
+    "http_readiness": {
+      "main": 200,
+      "namechange-test": 200
+    },
+    "temporary_server_browser_and_network_removed": true,
+    "foreclosure_server": "Stopped at start of this pass; left stopped",
+    "namechange_server": "Left running throughout"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-01",
+  "scope": "Amanda first-call signing, printing, and instruction feedback",
+  "local_only": true,
+  "full_run": {
+    "scenarios": [
+      {
+        "feature": "end_to_end.feature",
+        "name": "Maya gives instructions without appointing anyone",
+        "passed": false,
+        "steps": 10
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Maya gives instructions without appointing anyone",
+        "passed": true,
+        "steps": 10
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Devon appoints one agent and leaves optional instructions blank",
+        "passed": true,
+        "steps": 9
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Noor appoints an agent and alternate and writes care wishes",
+        "passed": true,
+        "steps": 11
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Casey combines instructions with one agent",
+        "passed": true,
+        "steps": 10
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Mar\u00eda writes long wishes with accented names and punctuation",
+        "passed": true,
+        "steps": 9
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Lee leaves all instructions blank without an agent",
+        "passed": true,
+        "steps": 6
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Noor removes the agent after reaching downloads",
+        "passed": true,
+        "steps": 15
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Noor removes only the alternate agent",
+        "passed": true,
+        "steps": 14
+      },
+      {
+        "feature": "scenarios.feature",
+        "name": "Maya changes from a notary to two witnesses before printing",
+        "passed": true,
+        "steps": 21
+      }
+    ],
+    "passed": 9,
+    "failed": 1
+  },
+  "targeted_retry": [
+    {
+      "feature": "end_to_end.feature",
+      "name": "Maya gives instructions without appointing anyone",
+      "passed": true,
+      "steps": 10
+    }
+  ],
+  "scenarios_verified": 10,
+  "steps_verified": 115,
+  "template_tests": {
+    "passed": 6,
+    "legal_wording_baseline_replaced": false,
+    "authorized_exceptions": [
+      "Route-specific execution summary",
+      "Removed option-number captions",
+      "Omitted unused signing section"
+    ]
+  },
+  "samples": [
+    {
+      "file": "06-FICTIONAL-next-steps.pdf",
+      "pages": 1,
+      "footer_verified_every_page": true
+    },
+    {
+      "file": "08-FICTIONAL-two-witnesses-next-steps.pdf",
+      "pages": 1,
+      "footer_verified_every_page": true
+    },
+    {
+      "file": "01-FICTIONAL-instructions-only.pdf",
+      "pages": 2,
+      "footer_verified_every_page": true
+    },
+    {
+      "file": "02-FICTIONAL-agent-only.pdf",
+      "pages": 4,
+      "footer_verified_every_page": true
+    },
+    {
+      "file": "03-FICTIONAL-combined-with-alternate.pdf",
+      "pages": 4,
+      "footer_verified_every_page": true
+    },
+    {
+      "file": "04-FICTIONAL-combined-without-alternate.pdf",
+      "pages": 4,
+      "footer_verified_every_page": true
+    },
+    {
+      "file": "05-FICTIONAL-long-answers-and-accented-text.pdf",
+      "pages": 4,
+      "footer_verified_every_page": true
+    },
+    {
+      "file": "07-FICTIONAL-combined-with-alternate-two-witnesses.pdf",
+      "pages": 5,
+      "footer_verified_every_page": true
+    }
+  ],
+  "sample_visual_review": {
+    "pages_inspected": 25,
+    "clipping_or_overlap_found": false
+  },
+  "source_checker": {
+    "errors": 0,
+    "warnings": [
+      "Long witness-qualification sentence",
+      "Long medical-record reminder sentence"
+    ],
+    "infos": 16
+  },
+  "browser_manual_checks": [
+    "No preselected signing route",
+    "Required-choice alert and focus",
+    "Space selects a signing choice",
+    "Updated download-screen reminders",
+    "Noor demo preserved at downloads"
+  ],
+  "review_action_counts": [
+    11,
+    16,
+    19
+  ],
+  "installed_runtime": {
+    "application_sha256": {
+      "data/static/health_care_accessibility.css": "048b0f4a29424639eab65d70f505f287550021febb50fc438736c67f988f8655",
+      "data/static/health_care_accessibility.js": "4208baafe537ea06dde5b86cd3636e0debe09799b186a2ca9744de7b420b01f7",
+      "data/questions/health_care_directive_2026.yml": "55aa4244ba51285167942bd3afcf1edec1efdc7bae3795d7a6768f729b659e0d",
+      "data/templates/health_care_directive_2026.docx": "56bf5f4f8575997f41aa5b1ad15d0e15f8dc4c1ebe1daa7dcfb0ae4a2ae6b4bb",
+      "data/templates/health_care_directive_2026_next_steps.docx": "0e478ebdfa96a2937b4b0a29ba21cb52067a6abb878ed6690bef06214435d68e"
+    },
+    "packages": {
+      "docassemble.base": {
+        "version": "1.10.7"
+      },
+      "docassemble.HealthCareDirective2026": {
+        "version": "1.0"
+      },
+      "docassemble.AssemblyLine": {
+        "version": "4.9.0",
+        "source_commit": "fdc7c6e9355e7433e9acb8521a6e3202dc39759e"
+      },
+      "docassemble.LawHelpMNBranding": {
+        "version": "0.0.2",
+        "source_commit": "f6b5c1a750ee4618a1182682fd42cb98e85b3670"
+      },
+      "docxtpl": {
+        "version": "0.20.2"
+      }
+    },
+    "nltk_service_enabled": true
+  },
+  "focused_accessibility": {
+    "status": "passed",
+    "viewport_scans": 27,
+    "report": "focused-accessibility.json",
+    "scope": "Nine selected states at 1280, 640, and 320 CSS pixels; automated rules and keyboard/error/review checks"
+  },
+  "limitations": [
+    "Focused automated checks are not a complete accessibility audit",
+    "Audio screen-reader testing not performed",
+    "Physical signing/printing not tested",
+    "Final content approval not inferred"
+  ],
+  "diagnostics": [
+    "First root-account sample conversion failed; conversion as the application account www-data passed",
+    "Initial full-run startup timeout and failure-screenshot error retained; targeted retry passed",
+    "Trailing blank lines in feature files trimmed during main run; no scenario, step, or assertion changed"
+  ]
+}

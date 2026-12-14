@@ -1,0 +1,8 @@
+{
+  "source_commit": "a2e30950e22471a505c1f05098fb5345cebab92a",
+  "normalization": "Body paragraph text in order; ignore whitespace and handwriting underscores; remove only the two template full stops following limits/comments placeholders. Headers and footers excluded.",
+  "sha256": {
+    "health_care_directive_2026.docx": "a9e2c90258c91763899c2a2c3156fade895c48615f76b224df800d9c12af5644",
+    "health_care_directive_2026_next_steps.docx": "e205684f5789f093c4879a1a54feb79db6681222e3f1b2445226109983e5ad79"
+  }
+}

@@ -19,6 +19,12 @@ Inspect long-answer pagination, signatures, mobile/keyboard navigation, and PDF 
 
 - `remove_alternate`: Noor removes only the alternate agent. Edit existing answers and assert the changed document or help screen.
 
-## Testing gaps to preserve for client review
+## Current execution scope
 
-No live LHI parity comparison, production deployment, full screen-reader audit, or client legal-content acceptance is claimed. See IMPROVEMENTS.md for the ordered remaining work. Extra-sheet workflows must be reviewed as manual steps.
+The suite contains nine regression scenarios in `scenarios.feature` and one representative scenario in `end_to_end.feature`, for ten total. This includes changing the signing route through review and checking both regenerated PDFs. The December 1 execution verifies ten scenarios and 115 non-hidden steps across a main run and one startup-timeout retry. Preserve the original attempts and results in [TEST_RESULTS.md](TEST_RESULTS.md).
+
+Synthetic template fixtures are separate from live-browser scenarios. Meeting documents are retired; they are not required to run the suite. Human screen-reader use, physical printing, and eventual release configuration remain separate checks. No live LHI parity or public deployment is claimed.
+
+## December 1 signing-route regression
+
+Retain all nine existing scenarios, each with an explicit signing choice. Exercise both notary and two-witness downloads and assert that the unused attestation is absent. Add a tenth scenario changing from notary to two witnesses through review, then check that both the regenerated directive and instructions match the new choice. Template checks cover both route bodies, reminder duplication, and PAGE/NUMPAGES footer fields. Sample verification checks the actual footer totals on every rendered PDF page.

@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-25",
+  "scope": "Offline handoff checks; not a full accessibility or security audit",
+  "application_sources_unchanged_since_passed_suite": true,
+  "tested_source_files_checked": 28,
+  "next_steps_source_hash_matches": true,
+  "all_nine_decisions_still_pending": true,
+  "docx": [
+    {
+      "file": "00-Amanda-review-guide-and-checklist.docx",
+      "tracked_changes": 0,
+      "comments": 0,
+      "tracking_enabled": false,
+      "heading_paragraphs": 20,
+      "external_relationships": [],
+      "macros": false
+    },
+    {
+      "file": "06-FICTIONAL-next-steps.docx",
+      "tracked_changes": 0,
+      "comments": 0,
+      "tracking_enabled": false,
+      "heading_paragraphs": 4,
+      "external_relationships": [
+        "https://www.lawhelpmn.org/self-help-library/fact-sheet/health-care-directives"
+      ],
+      "macros": false
+    },
+    {
+      "file": "samples/01-FICTIONAL-instructions-only.docx",
+      "tracked_changes": 0,
+      "comments": 0,
+      "tracking_enabled": false,
+      "heading_paragraphs": 7,
+      "external_relationships": [],
+      "macros": false
+    },
+    {
+      "file": "samples/02-FICTIONAL-agent-only.docx",
+      "tracked_changes": 0,
+      "comments": 0,
+      "tracking_enabled": false,
+      "heading_paragraphs": 8,
+      "external_relationships": [],
+      "macros": false
+    },
+    {
+      "file": "samples/03-FICTIONAL-combined-with-alternate.docx",
+      "tracked_changes": 0,
+      "comments": 0,
+      "tracking_enabled": false,
+      "heading_paragraphs": 11,
+      "external_relationships": [],
+      "macros": false
+    },
+    {
+      "file": "samples/04-FICTIONAL-combined-without-alternate.docx",
+      "tracked_changes": 0,
+      "comments": 0,
+      "tracking_enabled": false,
+      "heading_paragraphs": 11,
+      "external_relationships": [],
+      "macros": false
+    },
+    {
+      "file": "samples/05-FICTIONAL-long-answers-and-accented-text.docx",
+      "tracked_changes": 0,
+      "comments": 0,
+      "tracking_enabled": false,
+      "heading_paragraphs": 7,
+      "external_relationships": [],
+      "macros": false
+    }
+  ],
+  "pdf": [
+    {
+      "file": "00-Amanda-review-guide-and-checklist.pdf",
+      "pages": 5,
+      "structure_tree_present": true,
+      "language": "en",
+      "title": "Health care directive review package for Amanda",
+      "encrypted": false,
+      "embedded_files": false,
+      "javascript": false,
+      "every_page_has_extractable_text": true
+    },
+    {
+      "file": "06-FICTIONAL-next-steps.pdf",
+      "pages": 1,
+      "structure_tree_present": true,
+      "language": "en-US",
+      "title": "Next steps for your Minnesota health care directive",
+      "encrypted": false,
+      "embedded_files": false,
+      "javascript": false,
+      "every_page_has_extractable_text": true
+    },
+    {
+      "file": "samples/01-FICTIONAL-instructions-only.pdf",
+      "pages": 3,
+      "structure_tree_present": true,
+      "language": "en-US",
+      "title": "Minnesota health care directive",
+      "encrypted": false,
+      "embedded_files": false,
+      "javascript": false,
+      "every_page_has_extractable_text": true
+    },
+    {
+      "file": "samples/02-FICTIONAL-agent-only.pdf",
+      "pages": 4,
+      "structure_tree_present": true,
+      "language": "en-US",
+      "title": "Minnesota health care directive",
+      "encrypted": false,
+      "embedded_files": false,
+      "javascript": false,
+      "every_page_has_extractable_text": true
+    },
+    {
+      "file": "samples/03-FICTIONAL-combined-with-alternate.pdf",
+      "pages": 5,
+      "structure_tree_present": true,
+      "language": "en-US",
+      "title": "Minnesota health care directive",
+      "encrypted": false,
+      "embedded_files": false,
+      "javascript": false,
+      "every_page_has_extractable_text": true
+    },
+    {
+      "file": "samples/04-FICTIONAL-combined-without-alternate.pdf",
+      "pages": 4,
+      "structure_tree_present": true,
+      "language": "en-US",
+      "title": "Minnesota health care directive",
+      "encrypted": false,
+      "embedded_files": false,
+      "javascript": false,
+      "every_page_has_extractable_text": true
+    },
+    {
+      "file": "samples/05-FICTIONAL-long-answers-and-accented-text.pdf",
+      "pages": 5,
+      "structure_tree_present": true,
+      "language": "en-US",
+      "title": "Minnesota health care directive",
+      "encrypted": false,
+      "embedded_files": false,
+      "javascript": false,
+      "every_page_has_extractable_text": true
+    }
+  ],
+  "manual_checks_not_performed": [
+    "Screen-reader reading order and navigation",
+    "Keyboard-only and narrow-screen interview use",
+    "Intended-user comprehension",
+    "Legal/source-form acceptance",
+    "Live external link availability"
+  ],
+  "guide_pdf_metadata_update": {
+    "title": "Health care directive review package for Amanda",
+    "page_text_unchanged": true,
+    "all_five_rendered_pages_pixel_identical": true,
+    "existing_language_and_structure_tree_retained": true
+  },
+  "ready_for_first_content_review": true,
+  "ready_for_publication": false,
+  "new_browser_run": false,
+  "all_changes_local": true
+}

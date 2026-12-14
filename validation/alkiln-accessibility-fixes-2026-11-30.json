@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-30",
+  "scope": "Fresh complete local browser suite after accessibility fixes",
+  "scenario_count": 9,
+  "passed": 9,
+  "step_count": 70,
+  "hidden_lifecycle_entries_excluded": 18,
+  "status_counts": {
+    "passed": 9
+  },
+  "scenarios": [
+    {
+      "name": "Maya gives instructions without appointing anyone",
+      "tags": [
+        "@e2e"
+      ],
+      "status": "passed",
+      "steps": 7
+    },
+    {
+      "name": "Maya gives instructions without appointing anyone",
+      "tags": [
+        "@instructions_only"
+      ],
+      "status": "passed",
+      "steps": 7
+    },
+    {
+      "name": "Devon appoints one agent and leaves optional instructions blank",
+      "tags": [
+        "@agent_only"
+      ],
+      "status": "passed",
+      "steps": 6
+    },
+    {
+      "name": "Noor appoints an agent and alternate and writes care wishes",
+      "tags": [
+        "@combined"
+      ],
+      "status": "passed",
+      "steps": 8
+    },
+    {
+      "name": "Casey combines instructions with one agent",
+      "tags": [
+        "@combined_no_alternate"
+      ],
+      "status": "passed",
+      "steps": 7
+    },
+    {
+      "name": "Mar\u00eda writes long wishes with accented names and punctuation",
+      "tags": [
+        "@long_unicode"
+      ],
+      "status": "passed",
+      "steps": 6
+    },
+    {
+      "name": "Lee leaves all instructions blank without an agent",
+      "tags": [
+        "@blank_instructions"
+      ],
+      "status": "passed",
+      "steps": 6
+    },
+    {
+      "name": "Noor removes the agent after reaching downloads",
+      "tags": [
+        "@remove_agent"
+      ],
+      "status": "passed",
+      "steps": 12
+    },
+    {
+      "name": "Noor removes only the alternate agent",
+      "tags": [
+        "@remove_alternate"
+      ],
+      "status": "passed",
+      "steps": 11
+    }
+  ],
+  "source_sha256": {
+    "docassemble/HealthCareDirective2026/__init__.py": "7170a9c838cffe937add3580607422cd40c8596d3b21f33728c0279a49fa95dc",
+    "docassemble/HealthCareDirective2026/data/questions/health_care_directive_2026.yml": "c2a9a02c72cd590a947e88585d11d8a0dd2b1f69f5d15a65836adab8cadc0d23",
+    "docassemble/HealthCareDirective2026/data/sources/Courts.xlsx": "8fd1714857f9a204b0da1808afc27c93e39ca1a48a121a8924317966c10fb1af",
+    "docassemble/HealthCareDirective2026/data/sources/end_to_end.feature": "b61303f51712d994f399b9e209a4494afc057ad6fc66b812be4f2c72a525f9c8",
+    "docassemble/HealthCareDirective2026/data/sources/README.md": "caa1534f695c9928fbcc168a0fa9bcdf4f60069f71614e89a3a37b7334b47492",
+    "docassemble/HealthCareDirective2026/data/sources/scenarios.feature": "6e934b9f62f9166724f04f5a99ba7fb14e0ad14c80e92665f895c435736c9809",
+    "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.css": "b8da87effcdef9043ebf907a59ef6c205eb854220435f8da0e2e4e3cf90a7759",
+    "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.js": "679b2614b317eb4afc509ac4f6e7a02d747247f82291b22877a5006ab921cec6",
+    "docassemble/HealthCareDirective2026/data/static/LawHelpMN2x_002_resized.png": "0416590ddb5d837f0af1c4adf6bca4c8fb095ae8582e1fb9a6d77cc5cce4431a",
+    "docassemble/HealthCareDirective2026/data/static/LawHelpMNBranding_custom.css": "4aaa227b8c5cbee6b8b7a92717f0e740aaa7ae7dd6bd82e5b24775ccd8b9e414",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon-96x96.png": "c2e22cf455f1968c53e6795908987403c69e5ccd629c0fc318489b291ccd3769",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon.ico": "8b8be45621c7b6632b633d344979500504fa67783a0022360f63eae99c24c56c",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon.svg": "eefe6ef699fe9675e656f10f194b21e331f62819f3dc21cfa3eb029ef1f1e66e",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_apple-touch-icon.png": "9b3bc011705c50c1bb24628afc954980b658551ebb9be0333535a4541f7c1074",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_site.webmanifest": "01196c5cede8fd702ddd731c2180e51bd28de5cffcfd238e4c8391d09f8edc0a",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_web-app-manifest-512x512.png": "33b89212c288340e964452463b7fcf5b3feb42229c34bf47f5d042925955a259",
+    "docassemble/HealthCareDirective2026/data/static/README.md": "efc49cab70460eccaaa163024bb6c81070bdf414ac18411449a417c4274bb878",
+    "docassemble/HealthCareDirective2026/data/templates/health_care_directive_2026.docx": "08ca5f65fe13f2bf300626aa6430cab16d8f170dc302c2f4e6011e78d5488fb1",
+    "docassemble/HealthCareDirective2026/data/templates/health_care_directive_2026_next_steps.docx": "51434f3797cdca1acfad3411622d6d88560e5cd297839cf0b8f389d6e459e68d",
+    "docassemble/HealthCareDirective2026/data/templates/README.md": "ac46795db98c5aa0e138162898539caf51d43435b65c5797c038d3d2694d8cad",
+    "tests/check_accessibility.cjs": "1fc0e66e4e7aad578f5cf79759e7af4237bf6e514ffab17382ce2e950fdfdde7",
+    "tests/cucumber.cjs": "c462cf7a77b457489869c9d68af10096151e87b097cbb010edfe5cc097bee18f",
+    "tests/Dockerfile.alkiln": "81bdaea189ed4711702ceb28c2ef859dd8e3b34d7f0cf1fdc43b3b3727d30474",
+    "tests/Dockerfile.docassemble": "c8d5feee67dc3ad1e85248e52aed5a7a94ef9017210ef58238cf00ef6620a508",
+    "tests/run_alkiln.py": "276c010265a553cbcfc8058d5b4eae6b0257d03de7dbe897f9029866dad2f968",
+    "tests/run_alkiln_ci.py": "79adaefba700fd5678769ab4251b5bdb834081ad3bf2d1dd5c2036b258a2a058",
+    "tests/run_docker_e2e.py": "99deb16b3db85d94fafcff55553db5c3558fdef05c4ac0437f50ea7bb79d1b40",
+    "tests/steps.cjs": "ddcedc2132f3e75fd084e254a26b72620c51e8d5674b33406cd31509efd5b2c6",
+    "tests/test_templates.py": "e1ba5ad4ca8202317197ebde43a5b0cf362c62ec6b443af6a38ca2c996f6af5d",
+    "tools/build_review_samples.py": "649e0bfe4337c08206255ca7ddf35ca8b9bf25dab4d073ac94d711149e72df3d",
+    "pyproject.toml": "21a23b85e529592fdd066e93f660178ebcc6357a1d24073e6a873b1eb198cd8c",
+    "setup.py": "cf7aaee0f9c59e2783538d24b013bfe973626c16bfc5b051075dac3bdf0090a4"
+  },
+  "installed_runtime": {
+    "application_sha256": {
+      "data/static/health_care_accessibility.css": "b8da87effcdef9043ebf907a59ef6c205eb854220435f8da0e2e4e3cf90a7759",
+      "data/static/health_care_accessibility.js": "679b2614b317eb4afc509ac4f6e7a02d747247f82291b22877a5006ab921cec6",
+      "data/questions/health_care_directive_2026.yml": "c2a9a02c72cd590a947e88585d11d8a0dd2b1f69f5d15a65836adab8cadc0d23",
+      "data/templates/health_care_directive_2026.docx": "08ca5f65fe13f2bf300626aa6430cab16d8f170dc302c2f4e6011e78d5488fb1",
+      "data/templates/health_care_directive_2026_next_steps.docx": "51434f3797cdca1acfad3411622d6d88560e5cd297839cf0b8f389d6e459e68d"
+    },
+    "packages": {
+      "docassemble.base": {
+        "version": "1.10.7"
+      },
+      "docassemble.HealthCareDirective2026": {
+        "version": "1.0"
+      },
+      "docassemble.AssemblyLine": {
+        "version": "4.9.0",
+        "source_commit": "fdc7c6e9355e7433e9acb8521a6e3202dc39759e"
+      },
+      "docassemble.LawHelpMNBranding": {
+        "version": "0.0.2",
+        "source_commit": "f6b5c1a750ee4618a1182682fd42cb98e85b3670"
+      },
+      "docxtpl": {
+        "version": "0.20.2"
+      }
+    },
+    "nltk_service_enabled": true
+  },
+  "main_yaml_change": "Features block only; all other interview text and logic match the prior tested snapshot",
+  "tag_filter": "",
+  "assertions_suppressed": false,
+  "runner_exit_code": 0,
+  "artifacts": "env/accessibility-fixes/ci/",
+  "method": "Cached dependency image with current package files copied locally; test runner and features mounted from current working tree",
+  "legal_approval": "pending",
+  "remote_ci_run": false
+}

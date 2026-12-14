@@ -1,6 +1,11 @@
 ---
 include:
 - docassemble.AssemblyLine:assembly_line.yml
+- docassemble.LawHelpMNBranding:theme.yml
+---
+features:
+  css: health_care_accessibility.css
+  javascript: health_care_accessibility.js
 ---
 metadata:
   title: Minnesota health care directive
@@ -13,8 +18,9 @@ metadata:
     Have the names and contact information for any agents you want to choose.
     Think about the care you would want if you could not speak for yourself.
   when_you_are_finished: |
-    Review and print your directive. Complete the signing and witness or notary
-    sections before sharing signed copies with your agents and health care providers.
+    Review your directive and print multiple copies. Choose a notary or 2 witnesses
+    in this interview. Follow the instructions for your choice, then share signed
+    copies with your agents and health care providers.
   authors:
   - Amanda Sauber
   - Lemma Legal Consulting
@@ -88,6 +94,7 @@ code: |
     if not directive_choices["agent"] and not any(str(value(name)).strip() for name in instruction_variables):
       force_ask("organ_donation_wishes")
   nav.set_section("review_health_care_directive_2026")
+  signing_method
   health_care_directive_2026_download
 ---
 code: |
@@ -101,8 +108,12 @@ subquestion: |
   You can choose someone to make health care decisions for you, write down your
   wishes, or do both.
 
-  You will print the document and sign it with witnesses or a notary.
-  This interview does not collect electronic signatures.
+  At the end, you will choose whether to sign with a notary or 2 witnesses.
+  Your printed directive will include only the signing section you choose.
+  You can change your choice before printing.
+
+  Print multiple copies of your completed directive. Sign on paper, then make
+  signed copies to share. This interview does not collect electronic signatures.
 
   Read [Health Care Directives](https://www.lawhelpmn.org/self-help-library/fact-sheet/health-care-directives) on LawHelpMN for more information.
 ---
@@ -301,6 +312,35 @@ validation code: |
   if not directive_choices["agent"] and not any(str(value(name)).strip() for name in instruction_variables):
     validation_error("Write at least one health care instruction, or go back and choose an agent.", field="other_health_care_wishes")
 ---
+id: signing method
+question: |
+  How do you want to sign your directive?
+subquestion: |
+  Choose one way to complete your directive. Your form and instructions will
+  include only the signing route you choose. You can change this choice from
+  **Edit answers** before printing.
+
+  **Notary:** Arrange to meet with a notary public. Sign and date your directive
+  in front of the notary, who will complete the notary section.
+
+  **2 witnesses:** Arrange for 2 people age 18 or older to witness your signing.
+  Sign and date your directive in front of them. Both must complete the witness
+  section.
+
+  At least one witness must meet both of these rules on the day you sign:
+
+  * They are not a health care provider giving you direct care.
+  * They are not an employee of a health care provider giving you direct care.
+
+  Your health care agent and alternate agent cannot serve as your witnesses
+  or notary. Do not sign until you are with the people needed for your choice.
+fields:
+- Signing route: signing_method
+  datatype: radio
+  choices:
+  - Notary public: notary
+  - 2 witnesses: witnesses
+---
 id: directive review
 event: review_health_care_directive_2026
 question: |
@@ -376,6 +416,9 @@ review:
   show if: directive_choices['instructions']
   button: |
     Your wishes after death
+- Edit: signing_method
+  button: |
+    **Signing route:** ${ 'Notary public' if signing_method == 'notary' else '2 witnesses' }
 ---
 id: download health care directive
 event: health_care_directive_2026_download
@@ -386,10 +429,40 @@ subquestion: |
 
   ${ action_button_html(url_action('review_health_care_directive_2026'), label='Edit answers', color='info') }
 
+  **Print multiple copies of your directive.** Check that each copy includes
+  every page. After signing, make copies of the signed directive to share.
+  Keep your signed original.
+
   ${ al_user_bundle.download_list_html() }
 
-  Your directive is not valid until you sign it. Sign and date it in front
-  of 2 witnesses or a notary. Read the instructions for who can be a witness.
+  % if signing_method == 'notary':
+  **You chose a notary public.** Do not sign yet. Sign and date your directive
+  in front of the notary, who must complete the notary section.
+  % else:
+  **You chose 2 witnesses.** Do not sign yet. Sign and date your directive
+  in front of 2 people age 18 or older. Both must complete the witness section.
+
+  At least one witness must meet both of these rules on the day you sign:
+
+  * They are not a health care provider giving you direct care.
+  * They are not an employee of a health care provider giving you direct care.
+  % endif
+
+  Your health care agent and alternate agent cannot serve in the signing role
+  you chose. Review the instructions before signing. Your directive is not valid
+  until you complete the signing requirements.
+
+  **After signing:** Keep your directive with your personal papers in a safe
+  place, not in a safe deposit box. Give signed copies to your doctors, family,
+  close friends, and any agents you chose. Make sure your doctor is willing to
+  follow your wishes.
+
+  Ask your doctor's office to keep this document in your medical record.
+  Also give a copy to each hospital, home care agency, hospice, or nursing
+  facility where you receive care.
+
+  Review your directive when your wishes or contact information change.
+  Give an updated copy to everyone who has your previous directive.
 
   Learn more: [Health Care Directives](https://www.lawhelpmn.org/self-help-library/fact-sheet/health-care-directives) on LawHelpMN.
 progress: 100

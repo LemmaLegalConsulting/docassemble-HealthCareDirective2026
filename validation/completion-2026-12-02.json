@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-02",
+  "status": "local_automated_checks_passed",
+  "changes": [
+    "Split witness qualifications into two rules without changing their meaning",
+    "Placed multiple-copy printing reminder before downloads",
+    "Clarified sharing copies of the signed original",
+    "Split the medical-record reminder into shorter instructions",
+    "Fixed mobile section-menu overflow and measured fixed-header spacing",
+    "Restricted wheel discovery to the interview namespace",
+    "Corrected author and repository metadata from existing project information",
+    "Added a restricted release-config overlay and disabled test-server debug by default"
+  ],
+  "legal_templates_byte_for_byte_unchanged": true,
+  "acceptance_source_sha256": {
+    "docassemble/HealthCareDirective2026/__init__.py": "7170a9c838cffe937add3580607422cd40c8596d3b21f33728c0279a49fa95dc",
+    "docassemble/HealthCareDirective2026/data/questions/health_care_directive_2026.yml": "81de5a6bc73a5c2822cc4c400e60cba8fb5dc607d333a4cda3afa4c211da6254",
+    "docassemble/HealthCareDirective2026/data/sources/Courts.xlsx": "8fd1714857f9a204b0da1808afc27c93e39ca1a48a121a8924317966c10fb1af",
+    "docassemble/HealthCareDirective2026/data/sources/end_to_end.feature": "e1e4288bf84932364f25ac80ba71f7793ad9cff3916525cff3017c0292b6e1b5",
+    "docassemble/HealthCareDirective2026/data/sources/README.md": "caa1534f695c9928fbcc168a0fa9bcdf4f60069f71614e89a3a37b7334b47492",
+    "docassemble/HealthCareDirective2026/data/sources/scenarios.feature": "c4497af286d6152fc4ff346e6a3712f313165a5bf84adc2a1e1c7036cd84378b",
+    "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.css": "048b0f4a29424639eab65d70f505f287550021febb50fc438736c67f988f8655",
+    "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.js": "4208baafe537ea06dde5b86cd3636e0debe09799b186a2ca9744de7b420b01f7",
+    "docassemble/HealthCareDirective2026/data/static/LawHelpMN2x_002_resized.png": "0416590ddb5d837f0af1c4adf6bca4c8fb095ae8582e1fb9a6d77cc5cce4431a",
+    "docassemble/HealthCareDirective2026/data/static/LawHelpMNBranding_custom.css": "4aaa227b8c5cbee6b8b7a92717f0e740aaa7ae7dd6bd82e5b24775ccd8b9e414",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon-96x96.png": "c2e22cf455f1968c53e6795908987403c69e5ccd629c0fc318489b291ccd3769",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon.ico": "8b8be45621c7b6632b633d344979500504fa67783a0022360f63eae99c24c56c",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon.svg": "eefe6ef699fe9675e656f10f194b21e331f62819f3dc21cfa3eb029ef1f1e66e",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_apple-touch-icon.png": "9b3bc011705c50c1bb24628afc954980b658551ebb9be0333535a4541f7c1074",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_site.webmanifest": "01196c5cede8fd702ddd731c2180e51bd28de5cffcfd238e4c8391d09f8edc0a",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_web-app-manifest-512x512.png": "33b89212c288340e964452463b7fcf5b3feb42229c34bf47f5d042925955a259",
+    "docassemble/HealthCareDirective2026/data/static/README.md": "efc49cab70460eccaaa163024bb6c81070bdf414ac18411449a417c4274bb878",
+    "docassemble/HealthCareDirective2026/data/templates/health_care_directive_2026.docx": "56bf5f4f8575997f41aa5b1ad15d0e15f8dc4c1ebe1daa7dcfb0ae4a2ae6b4bb",
+    "docassemble/HealthCareDirective2026/data/templates/health_care_directive_2026_next_steps.docx": "0e478ebdfa96a2937b4b0a29ba21cb52067a6abb878ed6690bef06214435d68e",
+    "docassemble/HealthCareDirective2026/data/templates/README.md": "ac46795db98c5aa0e138162898539caf51d43435b65c5797c038d3d2694d8cad",
+    "tests/check_accessibility.cjs": "147877442a1726073b8e0cc5754f6bccbe9320bc30b0665a8bdc6372717612c5",
+    "tests/cucumber.cjs": "c462cf7a77b457489869c9d68af10096151e87b097cbb010edfe5cc097bee18f",
+    "tests/Dockerfile.alkiln": "81bdaea189ed4711702ceb28c2ef859dd8e3b34d7f0cf1fdc43b3b3727d30474",
+    "tests/Dockerfile.docassemble": "c8d5feee67dc3ad1e85248e52aed5a7a94ef9017210ef58238cf00ef6620a508",
+    "tests/run_alkiln.py": "276c010265a553cbcfc8058d5b4eae6b0257d03de7dbe897f9029866dad2f968",
+    "tests/run_alkiln_ci.py": "79adaefba700fd5678769ab4251b5bdb834081ad3bf2d1dd5c2036b258a2a058",
+    "tests/run_docker_e2e.py": "073923684e9bcb8cd1d8448d79a8be84768760f4a855f0f9acf44eb5e0c9fe30",
+    "tests/steps.cjs": "05157a70adf4c32e50af52990f884b85b9c4b6a450052dfbf9a5a607b7007757",
+    "tests/test_templates.py": "b3bb5cd3a8e9ef6198dd90a649d70f742f07e7d5fa5506b7729984dd40053ecb",
+    "tools/apply_amanda_signing_feedback.py": "6abb19eeeff5cdcc3e144e32595733a9317fa6bab9d7a05d4a9f9b4cfe28655d",
+    "tools/build_review_samples.py": "d54648560eab36db56bd2d6569b5d5891373ce9d14f5affcddd03de1fa7f7957",
+    "config/release-overlay.yml": "1fe4f11d983408add8249f364002bfbf8ad9c4327fb9ba2cd710621df1047ff1",
+    "config/RELEASE.md": "6d8aa215d0b053943cfd6800f1ac20a71b180d6c8d36f96cea0f8ee542024aca"
+  },
+  "final_source_sha256": {
+    "docassemble/HealthCareDirective2026/__init__.py": "7170a9c838cffe937add3580607422cd40c8596d3b21f33728c0279a49fa95dc",
+    "docassemble/HealthCareDirective2026/data/questions/health_care_directive_2026.yml": "81de5a6bc73a5c2822cc4c400e60cba8fb5dc607d333a4cda3afa4c211da6254",
+    "docassemble/HealthCareDirective2026/data/sources/Courts.xlsx": "8fd1714857f9a204b0da1808afc27c93e39ca1a48a121a8924317966c10fb1af",
+    "docassemble/HealthCareDirective2026/data/sources/end_to_end.feature": "e1e4288bf84932364f25ac80ba71f7793ad9cff3916525cff3017c0292b6e1b5",
+    "docassemble/HealthCareDirective2026/data/sources/README.md": "caa1534f695c9928fbcc168a0fa9bcdf4f60069f71614e89a3a37b7334b47492",
+    "docassemble/HealthCareDirective2026/data/sources/scenarios.feature": "c4497af286d6152fc4ff346e6a3712f313165a5bf84adc2a1e1c7036cd84378b",
+    "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.css": "bcbc4e9c4dfd0861c365185913bf1ae448166862b97e7e25c0b577f2cfcca41a",
+    "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.js": "626e44a1f8ca087c66a14308f0a94358584918074bc67bf4f833d37e27c1cde4",
+    "docassemble/HealthCareDirective2026/data/static/LawHelpMN2x_002_resized.png": "0416590ddb5d837f0af1c4adf6bca4c8fb095ae8582e1fb9a6d77cc5cce4431a",
+    "docassemble/HealthCareDirective2026/data/static/LawHelpMNBranding_custom.css": "4aaa227b8c5cbee6b8b7a92717f0e740aaa7ae7dd6bd82e5b24775ccd8b9e414",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon-96x96.png": "c2e22cf455f1968c53e6795908987403c69e5ccd629c0fc318489b291ccd3769",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon.ico": "8b8be45621c7b6632b633d344979500504fa67783a0022360f63eae99c24c56c",
+    "docassemble/HealthCareDirective2026/data/static/MNfavicon.svg": "eefe6ef699fe9675e656f10f194b21e331f62819f3dc21cfa3eb029ef1f1e66e",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_apple-touch-icon.png": "9b3bc011705c50c1bb24628afc954980b658551ebb9be0333535a4541f7c1074",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_site.webmanifest": "01196c5cede8fd702ddd731c2180e51bd28de5cffcfd238e4c8391d09f8edc0a",
+    "docassemble/HealthCareDirective2026/data/static/MNFavicon_web-app-manifest-512x512.png": "33b89212c288340e964452463b7fcf5b3feb42229c34bf47f5d042925955a259",
+    "docassemble/HealthCareDirective2026/data/static/README.md": "efc49cab70460eccaaa163024bb6c81070bdf414ac18411449a417c4274bb878",
+    "docassemble/HealthCareDirective2026/data/templates/health_care_directive_2026.docx": "56bf5f4f8575997f41aa5b1ad15d0e15f8dc4c1ebe1daa7dcfb0ae4a2ae6b4bb",
+    "docassemble/HealthCareDirective2026/data/templates/health_care_directive_2026_next_steps.docx": "0e478ebdfa96a2937b4b0a29ba21cb52067a6abb878ed6690bef06214435d68e",
+    "docassemble/HealthCareDirective2026/data/templates/README.md": "ac46795db98c5aa0e138162898539caf51d43435b65c5797c038d3d2694d8cad",
+    "tests/check_accessibility.cjs": "f7cddc5d60c9eae082ec7f5e259554e29362a83cdd844cced9a945419a87c90c",
+    "tests/cucumber.cjs": "c462cf7a77b457489869c9d68af10096151e87b097cbb010edfe5cc097bee18f",
+    "tests/Dockerfile.alkiln": "81bdaea189ed4711702ceb28c2ef859dd8e3b34d7f0cf1fdc43b3b3727d30474",
+    "tests/Dockerfile.docassemble": "c8d5feee67dc3ad1e85248e52aed5a7a94ef9017210ef58238cf00ef6620a508",
+    "tests/run_alkiln.py": "276c010265a553cbcfc8058d5b4eae6b0257d03de7dbe897f9029866dad2f968",
+    "tests/run_alkiln_ci.py": "79adaefba700fd5678769ab4251b5bdb834081ad3bf2d1dd5c2036b258a2a058",
+    "tests/run_docker_e2e.py": "073923684e9bcb8cd1d8448d79a8be84768760f4a855f0f9acf44eb5e0c9fe30",
+    "tests/steps.cjs": "05157a70adf4c32e50af52990f884b85b9c4b6a450052dfbf9a5a607b7007757",
+    "tests/test_templates.py": "b3bb5cd3a8e9ef6198dd90a649d70f742f07e7d5fa5506b7729984dd40053ecb",
+    "tools/apply_amanda_signing_feedback.py": "6abb19eeeff5cdcc3e144e32595733a9317fa6bab9d7a05d4a9f9b4cfe28655d",
+    "tools/build_review_samples.py": "d54648560eab36db56bd2d6569b5d5891373ce9d14f5affcddd03de1fa7f7957",
+    "config/release-overlay.yml": "1fe4f11d983408add8249f364002bfbf8ad9c4327fb9ba2cd710621df1047ff1",
+    "config/RELEASE.md": "6d8aa215d0b053943cfd6800f1ac20a71b180d6c8d36f96cea0f8ee542024aca"
+  },
+  "post_acceptance_changes": {
+    "files": [
+      "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.css",
+      "docassemble/HealthCareDirective2026/data/static/health_care_accessibility.js",
+      "tests/check_accessibility.cjs"
+    ],
+    "scope": "Mobile section-menu bounds and measured fixed-header spacing; expanded focused overflow/menu tests. Final installed source verified and focused suite rerun."
+  },
+  "suite": {
+    "scenarios_passed": 10,
+    "steps_passed": 115,
+    "clean_full_run": true,
+    "scenarios": [
+      {
+        "name": "Maya gives instructions without appointing anyone",
+        "steps": 10,
+        "status": "passed"
+      },
+      {
+        "name": "Maya gives instructions without appointing anyone",
+        "steps": 10,
+        "status": "passed"
+      },
+      {
+        "name": "Devon appoints one agent and leaves optional instructions blank",
+        "steps": 9,
+        "status": "passed"
+      },
+      {
+        "name": "Noor appoints an agent and alternate and writes care wishes",
+        "steps": 11,
+        "status": "passed"
+      },
+      {
+        "name": "Casey combines instructions with one agent",
+        "steps": 10,
+        "status": "passed"
+      },
+      {
+        "name": "Mar\u00eda writes long wishes with accented names and punctuation",
+        "steps": 9,
+        "status": "passed"
+      },
+      {
+        "name": "Lee leaves all instructions blank without an agent",
+        "steps": 6,
+        "status": "passed"
+      },
+      {
+        "name": "Noor removes the agent after reaching downloads",
+        "steps": 15,
+        "status": "passed"
+      },
+      {
+        "name": "Noor removes only the alternate agent",
+        "steps": 14,
+        "status": "passed"
+      },
+      {
+        "name": "Maya changes from a notary to two witnesses before printing",
+        "steps": 21,
+        "status": "passed"
+      }
+    ]
+  },
+  "template_tests": {
+    "passed": 6
+  },
+  "checker": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 16
+  },
+  "focused_accessibility": {
+    "viewport_scans": 27,
+    "whole_document_horizontal_overflow_rejected": true,
+    "menu_enter_escape_checked": true,
+    "status": "passed",
+    "printing_reminder_before_document_actions": true
+  },
+  "print_and_pdf_structure": {
+    "fresh_files": 10,
+    "fresh_pages": 31,
+    "letter_size_and_totals_verified": true,
+    "all_marked_text_groups_referenced": true,
+    "tag_order_matches_content_stream_order": true,
+    "font_unicode_mappings_used": true,
+    "scope": "Automated print preflight and tagged-text structure/order checks; not human screen-reader or physical printing"
+  },
+  "installed_runtime": {
+    "settings": {
+      "debug": false,
+      "enable playground": false,
+      "allow configuration editing": false,
+      "allow updates": false
+    },
+    "application_sha256": {
+      "data/questions/health_care_directive_2026.yml": "81de5a6bc73a5c2822cc4c400e60cba8fb5dc607d333a4cda3afa4c211da6254",
+      "data/templates/health_care_directive_2026.docx": "56bf5f4f8575997f41aa5b1ad15d0e15f8dc4c1ebe1daa7dcfb0ae4a2ae6b4bb",
+      "data/templates/health_care_directive_2026_next_steps.docx": "0e478ebdfa96a2937b4b0a29ba21cb52067a6abb878ed6690bef06214435d68e",
+      "data/static/health_care_accessibility.css": "bcbc4e9c4dfd0861c365185913bf1ae448166862b97e7e25c0b577f2cfcca41a",
+      "data/static/health_care_accessibility.js": "626e44a1f8ca087c66a14308f0a94358584918074bc67bf4f833d37e27c1cde4"
+    },
+    "branding_commit": "f6b5c1a750ee4618a1182682fd42cb98e85b3670",
+    "branding_theme_present": true,
+    "application_version": "1.0",
+    "runtime_versions": {
+      "docassemble.base": "1.10.7",
+      "docassemble.AssemblyLine": "4.9.0",
+      "docassemble.LawHelpMNBranding": "0.0.2",
+      "docxtpl": "0.20.2"
+    },
+    "requires_dist": [
+      "docassemble.LawHelpMNBranding @ git+https://github.com/LemmaLegalConsulting/docassemble-LawHelpMNBranding.git@f6b5c1a750ee4618a1182682fd42cb98e85b3670",
+      "docassemble.ALAnyState @ git+https://github.com/SuffolkLITLab/docassemble-ALAnyState.git@main",
+      "docassemble.ALWeaver @ git+https://github.com/SuffolkLITLab/docassemble-ALWeaver.git@main",
+      "docassemble.AssemblyLine @ git+https://github.com/SuffolkLITLab/docassemble-AssemblyLine.git@main",
+      "docassemble.GithubFeedbackForm @ git+https://github.com/SuffolkLITLab/docassemble-GithubFeedbackForm.git@main"
+    ]
+  },
+  "wheel": {
+    "wheel": "docassemble_healthcaredirective2026-1.0-py3-none-any.whl",
+    "sha256": "ab68dcab8a7db98489e0bf8d3a2eb55c9b0fb2a159f2d68f553480fa2c115906",
+    "final_wheel_installed_locally": true,
+    "all_interview_data_matches_source": true,
+    "only_interview_namespace_and_metadata": true,
+    "requires_dist": [
+      "docassemble.LawHelpMNBranding @ git+https://github.com/LemmaLegalConsulting/docassemble-LawHelpMNBranding.git@f6b5c1a750ee4618a1182682fd42cb98e85b3670",
+      "docassemble.ALAnyState @ git+https://github.com/SuffolkLITLab/docassemble-ALAnyState.git@main",
+      "docassemble.ALWeaver @ git+https://github.com/SuffolkLITLab/docassemble-ALWeaver.git@main",
+      "docassemble.AssemblyLine @ git+https://github.com/SuffolkLITLab/docassemble-AssemblyLine.git@main",
+      "docassemble.GithubFeedbackForm @ git+https://github.com/SuffolkLITLab/docassemble-GithubFeedbackForm.git@main"
+    ],
+    "author": "Amanda Sauber <alsauber@mnlegalservices.org>",
+    "project_urls": [
+      "Homepage, https://github.com/LemmaLegalConsulting/docassemble-HealthCareDirective2026"
+    ]
+  },
+  "focused_test_iterations": [
+    {
+      "path": "affected/results.json",
+      "status": "failed",
+      "reason": "Mobile menu targeted at desktop width; corrected test viewport"
+    },
+    {
+      "path": "affected-final/results.json",
+      "status": "passed",
+      "limitation": "Header overlap not yet asserted"
+    },
+    {
+      "path": "final-ui/results.json",
+      "status": "failed",
+      "reason": "Header check exposed body-padding specificity; corrected selector"
+    },
+    {
+      "path": "final-ui-verified/results.json",
+      "status": "passed",
+      "viewport_scans": 27
+    }
+  ],
+  "infrastructure_attempts": {
+    "first_attempt": "Docker engine returned 500/502; browser container creation failed before tests started. Retained separately under attempts/docker-engine-failure.",
+    "recovery": "Supported Docker Desktop force-stop/start after normal restart timed out; existing Name Change and Foreclosure servers restored before rerun"
+  },
+  "remaining_manual_checks": [
+    "Listen with a screen reader in a supported PDF reader/browser",
+    "Print a complete copy and confirm writing space and printer margins",
+    "Confirm destination publisher/operator, contact, privacy/terms notices, and release configuration before any public deployment"
+  ],
+  "publication_performed": false,
+  "review_package_created": false,
+  "environment_restored": {
+    "date": "2026-12-02",
+    "readiness_http": {
+      "main": 200,
+      "namechange": 200,
+      "foreclosure": 200
+    },
+    "completion_test_server": "stopped after verification",
+    "temporary_browser_containers": "completed and removed by --rm",
+    "no_review_package_created": true,
+    "no_remote_push_or_publication": true
+  },
+  "distribution_metadata_sha256": {
+    "pyproject.toml": "a9bfe036fd4b6d9a1fa0fd6bd53d0068aaa8148d07cdf479f4157aa8fa832509",
+    "setup.py": "bcb2bb34e696ccb13480c8952ff4b69e5f06ffe865adea34c353b78a8089b846",
+    "README.md": "a975c549031223641b56811553b0978175fff358be9ca8e2fb47c4781dcb9613"
+  }
+}

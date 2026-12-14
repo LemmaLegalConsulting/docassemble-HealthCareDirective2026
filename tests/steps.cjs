@@ -2,7 +2,7 @@ const path=require('node:path');
 const fs=require('node:fs');
 const {execFileSync}=require('node:child_process');
 const alkiln=process.env.ALKILN_PATH;
-const {Then}=require(path.join(alkiln,'node_modules/@cucumber/cucumber'));
+const {Then,AfterStep}=require(path.join(alkiln,'node_modules/@cucumber/cucumber'));
 const scope=require(path.join(alkiln,'lib/scope'));
 // Docassemble now uses div.da-button-set instead of fieldset for these controls.
 // Restrict the compatibility change to selectors; keep ALKiln navigation/assertions.
@@ -17,6 +17,20 @@ scope.setCheckbox=async (_scope,{label,answer})=>{
  },String(answer).toLowerCase()==='true');
 };
 const clean=s=>s.replace(/\s+/g,' ').trim();
+const reviewLabelCounts=new Set();
+AfterStep(async()=>{
+ if(!scope.page || scope.page.isClosed())return;
+ const actions=await scope.page.$$eval('#daquestion .daformreview .da-review-action',links=>links.map(e=>({
+  name:e.getAttribute('aria-label'),visible:e.innerText.replace(/\s+/g,' ').trim()
+ })));
+ if(!actions.length)return;
+ if(actions.some(a=>!a.name || a.name==='Edit' || a.visible!==a.name))throw Error('Review actions need matching contextual visible and accessible names');
+ if(new Set(actions.map(a=>a.name)).size!==actions.length)throw Error('Review action names must distinguish every editable section');
+ reviewLabelCounts.add(actions.length);
+ if(process.env.HCD_REVIEW_EVIDENCE)fs.writeFileSync(process.env.HCD_REVIEW_EVIDENCE,JSON.stringify({
+  observed_action_counts:[...reviewLabelCounts].sort((a,b)=>a-b),latest_names:actions.map(a=>a.name)
+ },null,2));
+});
 Then('the downloaded PDF {string} should contain {string}',async(file,expected)=>{
  const pdf=path.join(scope.paths.scenario,file);
  const text=clean(execFileSync('pdftotext',[pdf,'-'],{encoding:'utf8'}));

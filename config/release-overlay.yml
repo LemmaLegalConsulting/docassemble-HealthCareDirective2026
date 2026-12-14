@@ -1,0 +1,6 @@
+# Merge these settings into the intended server configuration before release.
+# This is an overlay, not a standalone server configuration.
+debug: false
+enable playground: false
+allow configuration editing: false
+allow updates: false
