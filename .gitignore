@@ -45,3 +45,7 @@ share/python-wheels/
 .alkiln-artifacts/
 runtime_config.json
 node_modules/
+
+# Local generated previews and copied diagnostic assets.
+/output/
+/j-ignored/

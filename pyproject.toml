@@ -10,9 +10,10 @@ version = "1.0"
 description = "Health Care Directive 2026"
 readme = "README.md"
 authors = [
-    { name = "", email = "alsauber@mnlegalservices.org" },
+    { name = "Amanda Sauber", email = "alsauber@mnlegalservices.org" },
 ]
 dependencies = [
+    "docassemble.LawHelpMNBranding @ git+https://github.com/LemmaLegalConsulting/docassemble-LawHelpMNBranding.git@f6b5c1a750ee4618a1182682fd42cb98e85b3670",
     "docassemble.ALAnyState @ git+https://github.com/SuffolkLITLab/docassemble-ALAnyState.git@main",
     "docassemble.ALWeaver @ git+https://github.com/SuffolkLITLab/docassemble-ALWeaver.git@main",
     "docassemble.AssemblyLine @ git+https://github.com/SuffolkLITLab/docassemble-AssemblyLine.git@main",
@@ -24,9 +25,11 @@ license-files = [
 ]
 
 [project.urls]
-Homepage = "https://courtformsonline.org"
+Homepage = "https://github.com/LemmaLegalConsulting/docassemble-HealthCareDirective2026"
 
 [tool.setuptools.packages.find]
 where = [
     ".",
 ]
+
+include = ["docassemble", "docassemble.HealthCareDirective2026*"]
